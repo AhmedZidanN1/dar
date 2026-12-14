@@ -569,6 +569,25 @@
    "mode": "hybrid",
    "slug": "velvet-storage-ottoman",
    "alt": "بوف مخملي بحاوية تخزين — أثاث صغير من متجر dar"
+  },
+  {
+   "name": "إبريق سيراميك",
+   "cat": "decor",
+   "sub": "ديكور",
+   "price_egp": 698,
+   "price_usd": 12.86,
+   "was_egp": 0,
+   "discount": 0,
+   "rating": 0,
+   "evals": 0,
+   "sold": "",
+   "img": "assets/img/ceramic-pitcher-white.webp",
+   "sizes": [],
+   "colors": [],
+   "desc": "إبريق سيراميك أبيض بتصميم كلاسيكي، للمياه والعصائر وللديكور",
+   "mode": "hybrid",
+   "slug": "ceramic-pitcher-white",
+   "alt": "إبريق سيراميك — ديكور من متجر dar"
   }
  ],
  "hero": [
